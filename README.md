@@ -21,23 +21,32 @@
 
 <br>
 
-### About Me
+<h3 align="center">About Me</h3>
 
-Hi, I'm **Phạm Thế Hùng**, an Information Technology student at **Van Lang University** (Expected graduation: **2027**) based in **Ho Chi Minh City, Vietnam**.
-
-I have a strong passion for **Deep Learning** and **Computer Vision**, especially in bridging the gap between academic research and practical, real-world AI applications. Right now, I spend most of my time experimenting with **recommendation systems** and developing **traffic behavior recognition models**, constantly looking for ways to make AI pipelines faster, smarter, and more reliable.
+<div align="center">
+  <p>
+    Hi, I'm <strong>Phạm Thế Hùng</strong>, an Information Technology student at <strong>Van Lang University</strong> (Expected graduation: <strong>2027</strong>) based in <strong>Ho Chi Minh City, Vietnam</strong>.
+  </p>
+  <p>
+    I have a strong passion for <strong>Deep Learning</strong> and <strong>Computer Vision</strong>, especially in bridging the gap between academic research and practical, real-world AI applications. Right now, I spend most of my time experimenting with <strong>recommendation systems</strong> and developing <strong>traffic behavior recognition models</strong>, constantly looking for ways to make AI pipelines faster, smarter, and more reliable.
+  </p>
+</div>
 
 <br>
 
-### Core Focus
+<h3 align="center">Core Focus</h3>
+
+<div align="center">
 
 | Deep Learning & CV | Recommendation Systems | AI Deployment |
-| :--- | :--- | :--- |
+| :---: | :---: | :---: |
 | Designing and training vision models with **PyTorch** and **OpenCV** for traffic behavior recognition and real-world perception tasks. | Building and optimizing data-driven recommendation pipelines using **Scikit-learn**, **Pandas**, and **NumPy**. | Turning research prototypes into interactive web apps and APIs with **Streamlit** and **Flask**. |
+
+</div>
 
 <br>
 
-### Tech Stack
+<h3 align="center">Tech Stack</h3>
 
 <div align="center">
   <p>
@@ -61,11 +70,15 @@ I have a strong passion for **Deep Learning** and **Computer Vision**, especiall
 
 <br>
 
-### What I'm Exploring & Open To
+<h3 align="center">What I'm Exploring & Open To</h3>
+
+<div align="center">
 
 | Currently Exploring | Open For Collaboration |
-| :--- | :--- |
-| • Optimizing Deep Learning models for real-time inference<br>• Reliable AI & uncertainty estimation in Computer Vision<br>• End-to-end ML pipelines from training to web deployment | • AI / Machine Learning research projects<br>• Computer Vision & Python open-source tooling<br>• Tech discussions, competitions & internship opportunities |
+| :---: | :---: |
+| Optimizing Deep Learning models for real-time inference<br>Reliable AI & uncertainty estimation in Computer Vision<br>End-to-end ML pipelines from training to web deployment | AI / Machine Learning research projects<br>Computer Vision & Python open-source tooling<br>Tech discussions, competitions & internship opportunities |
+
+</div>
 
 <br>
 
