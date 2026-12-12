@@ -1,3 +1,4 @@
+<!-- HEADER BANNER -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Ph%E1%BA%A1m%20Th%E1%BA%BF%20H%C3%B9ng&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Deep%20Learning%20%7C%20Computer%20Vision%20%7C%20AI%20Engineering&descSize=16&descAlignY=60&animation=fadeIn" alt="Header Banner" />
 </div>
@@ -20,21 +21,11 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👋 About Me
 
-```python
-class AIStudent:
-    def __init__(self):
-        self.name = "Phạm Thế Hùng"
-        self.location = "Ho Chi Minh City, Vietnam"
-        self.university = "Van Lang University (Expected Graduation: 2027)"
-        self.focus = ["Deep Learning", "Computer Vision", "Applied ML"]
-        self.current_work = [
-            "Optimizing Recommendation Systems",
-            "Traffic Behavior Recognition Pipelines"
-        ]
-        self.open_to = "AI/ML Research, Python Tooling & Open-Source Collaboration"
-```
+Hi, I'm **Phạm Thế Hùng**, an Information Technology student at **Van Lang University** (Expected graduation: **2027**) based in **Ho Chi Minh City, Vietnam**.
+
+I have a strong passion for **Deep Learning** and **Computer Vision**, especially in bridging the gap between academic research and practical, real-world AI applications. Right now, I spend most of my time experimenting with **recommendation systems** and developing **traffic behavior recognition models**, constantly looking for ways to make AI pipelines faster, smarter, and more reliable.
 
 ---
 
@@ -46,7 +37,7 @@ class AIStudent:
 
 ---
 
-### Tech Stack
+### 🛠️ Tech Stack
 
 **AI, Machine Learning & Data Science**
 <p>
@@ -69,17 +60,16 @@ class AIStudent:
 
 ---
 
-### GitHub Activity
+### What I'm Exploring & Open To
 
-<div align="center">
-  <img height="160em" src="https://streak-stats.demolab.com?user=hungpahm2725&theme=github-dark-blue&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&border_radius=8" alt="GitHub Streak" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hungpahm2725&layout=compact&langs_count=4&hide=html&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&border_radius=8" alt="Top Languages" />
-</div>
+| Currently Exploring | Open For Collaboration |
+| :--- | :--- |
+| • Optimizing Deep Learning models for real-time inference<br>• Reliable AI & uncertainty estimation in Computer Vision<br>• End-to-end ML pipelines from training to web deployment | • AI / Machine Learning research projects<br>• Computer Vision & Python open-source tooling<br>• Tech discussions, competitions & internship opportunities |
 
 <br>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hungpahm2725&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=false&border_color=30363d" alt="Activity Graph" />
+  <b>💬 Have an interesting AI idea or project? Feel free to reach out via <a href="mailto:phamthehung092@gmail.com">email</a>!</b>
 </div>
 
 <!-- FOOTER BANNER -->
