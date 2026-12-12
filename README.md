@@ -17,8 +17,6 @@
     <img src="https://img.shields.io/badge/GitHub-hungpahm2725-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub" />
 </p>
 
-<br>
-
 <h3 align="center">About Me</h3>
 
 <div align="center">
@@ -30,8 +28,6 @@
   </p>
 </div>
 
-<br>
-
 <h3 align="center">Core Focus</h3>
 
 <div align="center">
@@ -41,8 +37,6 @@
 | Designing and training vision models with **PyTorch** and **OpenCV** for traffic behavior recognition and real-world perception tasks. | Building and optimizing data-driven recommendation pipelines using **Scikit-learn**, **Pandas**, and **NumPy**. | Turning research prototypes into interactive web apps and APIs with **Streamlit** and **Flask**. |
 
 </div>
-
-<br>
 
 <h3 align="center">Tech Stack</h3>
 
@@ -65,8 +59,6 @@
     <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
   </p>
 </div>
-
-<br>
 
 <h3 align="center">What I'm Exploring & Open To</h3>
 
