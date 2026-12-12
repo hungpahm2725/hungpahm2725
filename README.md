@@ -15,8 +15,6 @@
   </a>
   <a href="https://github.com/hungpahm2725">
     <img src="https://img.shields.io/badge/GitHub-hungpahm2725-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=hungpahm2725&label=Views&color=1f6feb&style=flat-square" alt="Profile Views" />
 </p>
 
 <br>
