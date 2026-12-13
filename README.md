@@ -1,4 +1,3 @@
-<!-- HEADER -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112240,100:1f6feb&height=180&section=header&text=Ph%E1%BA%A1m%20Th%E1%BA%BF%20H%C3%B9ng&fontSize=38&fontColor=f0f6fc&fontAlignY=38&desc=Deep%20Learning%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20AI%20Engineering&descSize=15&descAlignY=60&animation=fadeIn" alt="Header Banner" />
 </div>
@@ -17,7 +16,7 @@
     <img src="https://img.shields.io/badge/GitHub-hungpahm2725-161B22?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub" />
 </p>
 
-<h3 align="center">About Me</h3>
+<h2 align="center">About Me</h2>
 
 <div align="center">
   <p>
@@ -28,7 +27,7 @@
   </p>
 </div>
 
-<h3 align="center">Core Focus</h3>
+<h2 align="center">Core Focus</h2>
 
 <div align="center">
 
@@ -38,7 +37,7 @@
 
 </div>
 
-<h3 align="center">Tech Stack</h3>
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
   <p>
@@ -60,7 +59,7 @@
   </p>
 </div>
 
-<h3 align="center">What I'm Exploring & Open To</h3>
+<h2 align="center">What I'm Exploring & Open To</h2>
 
 <div align="center">
 
@@ -72,7 +71,6 @@
 
 <br>
 
-<!-- FOOTER -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:112240,100:0d1117&height=80&section=footer" alt="Footer Banner" />
 </div>
